@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 __pycache__/
 .pytest_cache/
 .coverage
 htmlcov/
+=======
+
+>>>>>>> be047909b7dbb6db6c2f5b8424c6aa7a07fa57d7
